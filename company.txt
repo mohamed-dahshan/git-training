@@ -1,3 +1,4 @@
 Company: Oakland General Trading
 Department: Software Development
 Learning: Git and GitHub
+Location: Sharjah, UAE
